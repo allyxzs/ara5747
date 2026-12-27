@@ -1,0 +1,10 @@
+name: ara5747
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Personal Digital Libraries Chronicler — personal digital libraries chronicler with timeline, milestones, notes and retrospective (ARA 5747, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5747:
+    main: src/main.cr
