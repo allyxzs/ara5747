@@ -1,0 +1,33 @@
+{
+ "n": 5747,
+ "name": "Personal Digital Libraries Chronicler",
+ "function": "personal digital libraries chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#e9ff70",
+ "layout": "photo",
+ "port": 57470,
+ "defaults": [
+  42.0,
+  10.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  31.5,
+  3.15,
+  40.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (personal digital library shelves)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 24 v72 M30 24 h14 v72 H30 M50 24 h14 v72 H50 M70 30 l12-4 18 68 -12 4 Z\" fill=\"none\" stroke=\"#e9ff70\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M20 102 h84\" stroke=\"#e9ff70\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
